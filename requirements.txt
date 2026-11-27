@@ -1,0 +1,5 @@
+requests>=2.31
+mutagen>=1.47
+imageio-ffmpeg>=0.5
+truststore>=0.9
+PyQt6>=6.7
